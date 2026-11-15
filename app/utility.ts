@@ -5,7 +5,7 @@ export function debounce(func: Function, d: number){
     return (city: string)=>{
         if(id) clearTimeout(id);
         id = setTimeout(()=>{
-            func(city)
+            return func(city)
         }, d);
     };
 }

@@ -12,6 +12,7 @@ export default function BioDataForm(){
 
     const [name, setName] = useState("");
     const [response, setResponse] = useState("");
+    
     const handleSubmit = async (e: any) => {
         e.preventDefault();
         const formData = new FormData(e.target);
